@@ -1,16 +1,15 @@
-# tugas_flutter
+# Flutter
 
-A new Flutter project.
+Membuat tampilan sederhana di flutter.
 
-## Getting Started
+## Dependecy
 
-This project is a starting point for a Flutter application.
+Carousel Slider: https://pub.dev/packages/carousel_slider
 
-A few resources to get you started if this is your first Flutter project:
+## Demo Video
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Google Drive: https://drive.google.com/file/d/1f4Pb0t23655txhGuK4GtQDjYJr1_IYlN/view?usp=sharing
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Screenshot
+
+![alt text](assets/resources/images/ss.jpg)
